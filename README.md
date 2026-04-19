@@ -7,28 +7,23 @@ I build modern, responsive, and user-friendly applications from front-end to bac
 
 ## Skills  
 
-**Front-End**  
-- HTML, CSS, SASS  
-- JavaScript, React, Angular, Next.js  
-- Tailwind, Bootstrap, Responsive Design  
+**Front-End (Core)**  
+- HTML, CSS, JavaScript, React, Next.js  
+
+**Front-End (Additional)**  
+- Angular, SASS, Tailwind, Bootstrap  
 
 **Back-End**  
-- Node.js, PHP, Python  
-- C#, Java  
+- Node.js, PHP, Python, C#, Java  
 - API integration & server-side development  
 
 **Databases**  
-- MySQL  
-- PostgreSQL  
-- MongoDB
-- Neo4j  
-- SQLite  
+- MySQL, PostgreSQL, MongoDB, Neo4j, SQLite  
 
 **UI/UX Design**  
-- Figma  
-- Accessibility (WCAG, ARIA)  
-- Theme toggles, custom avatars, message bubbles  
+- Figma, Accessibility (WCAG, ARIA)  
 - Wireframing, prototyping, usability testing  
+- Theme toggles, custom avatars, message bubbles  
 
 ---
 
@@ -38,7 +33,7 @@ I build modern, responsive, and user-friendly applications from front-end to bac
   Showcasing my projects, skills, and design practice.  
 
 - **[Futuristic Designs](https://futuristic-designs.web.app)**  
-  My website showcases modern design and responsive layouts.  
+  Modern design showcase with responsive layouts and polished UI.  
 
 - **[QuickChat](https://chat-application-lovat-one.vercel.app)**  
   Real-time chat app with custom avatars, gradient message bubbles, and polished UI.  
@@ -49,8 +44,17 @@ I build modern, responsive, and user-friendly applications from front-end to bac
 - **[Event Registration App](https://event-registration-app-dun.vercel.app)**  
   Event scheduling and registration system with database integration.  
 
+- **[GitHub User Explorer](https://githubuserexplorer-hazel.vercel.app)**  
+  Interactive tool for exploring GitHub users and repositories with a clean interface.  
+
+- **[Team Hub](https://team-hub-three-beta.vercel.app)**  
+  Collaboration platform for managing teams, projects, and shared resources.  
+
+- **[Certificate Dashboard](https://certificate-dashboard-silk.vercel.app/support)**  
+  Dashboard for managing and verifying certificates with secure database integration.  
+
 ---
 
 ## Connect With Me  
 - [GitHub](https://github.com/Kerry-Mannette)  
-- [Portfolio](https://kerry-mannette.web.app)
+- [Portfolio](https://kerry-mannette.web.app)  
