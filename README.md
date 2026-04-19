@@ -50,8 +50,8 @@ I build modern, responsive, and user-friendly applications from front-end to bac
 - **[Team Hub](https://team-hub-three-beta.vercel.app)**  
   Collaboration platform for managing teams, projects, and shared resources.  
 
-- **[Certificate Dashboard](https://certificate-dashboard-silk.vercel.app/support)**  
-  Dashboard for managing and verifying certificates with secure database integration.  
+- **[Certificate Dashboard](https://certificate-dashboard-silk.vercel.app)**  
+   Dashboard for managing and verifying certificates.  
 
 ---
 
