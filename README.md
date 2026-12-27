@@ -1,5 +1,3 @@
-<img width="1344" height="756" alt="Gemini_Generated_Image_5fcd53e3079b240f" src="https://github.com/user-attachments/assets/a71e4d98-b579-4707-b79d-7c93be524313" />
-
 # Kerry Mannette
 
 ## Full-Stack Web Developer
