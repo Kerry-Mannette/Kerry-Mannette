@@ -42,9 +42,13 @@ I build modern, responsive, and user-friendly applications from front-end to bac
 
   Real-time chat app with custom avatars, gradient message bubbles, and polished UI.
 
-  - **[Island Homes](https://islandhomes-production.up.railway.app)**
+- **[Island Homes](https://islandhomes-production.up.railway.app)**
 
-  A full-stack web application designed to help users discover rental properties in Trinidad and Tobago. The platform supports   property listings, user authentication, and property management.
+  A full-stack web application designed to help users discover rental properties in Trinidad and Tobago. The platform supports property listings, user authentication, and property management.
+
+  **Tech Stack:** React, JavaScript, Node.js, Express, MongoDB Atlas, HTML, CSS
+
+  **Deployment:** Railway
 
 - **[Weather App](https://weather-application-ochre-one.vercel.app)**
 
