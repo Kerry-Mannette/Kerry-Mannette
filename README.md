@@ -46,10 +46,6 @@ I build modern, responsive, and user-friendly applications from front-end to bac
 
   A full-stack web application designed to help users discover rental properties in Trinidad and Tobago. The platform supports property listings, user authentication, and property management.
 
-  **Tech Stack:** React, JavaScript, Node.js, Express, MongoDB Atlas, HTML, CSS
-
-  **Deployment:** Railway
-
 - **[Weather App](https://weather-application-ochre-one.vercel.app)**
 
   Full-stack app integrating APIs for live weather updates.
