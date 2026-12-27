@@ -1,3 +1,5 @@
+![Kerry Mannette Banner](./banner.jpg)
+
 # Kerry Mannette
 
 ## Full-Stack Web Developer
