@@ -42,7 +42,7 @@ I build modern, responsive, and user-friendly applications from front-end to bac
 
   Real-time chat app with custom avatars, gradient message bubbles, and polished UI.
 
-  - **Island Homes | Full-Stack Rental Property Platform**
+  - **[Island Homes](https://islandhomes-production.up.railway.app)**
 
   A full-stack web application designed to help users discover rental properties in Trinidad and Tobago. The platform supports   property listings, user authentication, and property management.
 
